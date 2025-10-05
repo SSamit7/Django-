@@ -1,0 +1,24 @@
+.{% extends 'layout.html' %}
+
+{% block  content  %}
+test content for froms
+
+<form method="POST">
+    {% csrf_token %}
+    {{form.as_p }}
+ <button type="submit">
+    search team 
+ </button>
+</form>
+ {% if stores %}
+  <h2>Stores available</h2>
+  <ul>
+    {% for s in stores %}
+      <li>{{ s.name }} - {{ s.location }}</li>
+    {% endfor %}
+  </ul>
+{% else %}
+  <p>No stores found for this club.</p>
+{% endif %}
+
+{% endblock %}

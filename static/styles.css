@@ -1,0 +1,122 @@
+body {
+    margin: 30px;
+    padding: 0;
+    font-family: sans-serif;
+    background-color: darkblue;
+    width: 100%;
+    
+}
+h1{
+text-align: left;
+color: red;
+margin-left: 60px;
+}
+#banner{
+    width: 97%;
+    height: 240px;
+    object-fit: cover;
+}
+#team{
+    padding:20px;
+    width: 100%;
+    
+}
+a{
+    text-decoration: none ;
+}
+
+.location{
+    color: black;
+    margin-left: 50px;
+    margin-bottom: 16px;
+}
+p {
+    font-family:sans-serif;
+    color:green;}
+    #about{
+        display:flex;
+    }
+#description{
+    width: 50%;
+    padding: 0 8px;
+    padding-right: 8px;
+}
+#team image {
+    width: 50%;
+}
+h2{
+    margin-left: 50px;
+}
+h3{
+    margin-left: 50px;
+    margin-bottom: 0;margin-top: 0;
+}
+.apply{
+    float: right;
+    margin-left: 220px;
+
+}
+#about{
+    display: flex;
+    max-width: 800px;
+margin-right: 80px;
+    text-decoration: none;
+    margin: 15px 8px;
+    padding: 8px;
+}
+
+
+#footer{
+    background-color: gray;
+    padding: 16px;
+    margin-top: 16px;
+    
+}
+#logo{
+    height: 32px;
+}
+
+#footer-links{
+    list-style: none;
+    
+}
+#footer-links li{
+    display: inline ; 
+    margin: 0 16px ;
+    
+    
+}
+#s{
+    text-align: center;
+    color: aqua;
+}
+#c{
+color:red;
+}
+#jobs{
+    max-width: 800px;
+    margin: 0% auto;
+    padding: 0% 8px;
+}
+#navbar{
+    padding: 8px;
+   margin:0%
+    
+}
+#footer-btn {
+    display: inline-block;       /* keeps it only as wide as content */
+    background-color: #007BFF;   /* Blue */
+    color: white;
+    text-decoration: none;       /* remove underline */
+    padding: 10px 20px;          /* control width */
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+
+}
+
+#footer-btn:hover {
+    background-color: #0056b3;   /* darker on hover */
+}
+
